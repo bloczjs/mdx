@@ -36,7 +36,7 @@
     },
     "dependencies": {
         "@types/mdx": "^2.0.14",
-        "unist-util-select": "^5.1.0"
+        "unist-util-select": "^6.0.0"
     },
     "peerDependencies": {
         "@mdx-js/mdx": "^2.0.0",
